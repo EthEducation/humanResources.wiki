@@ -1,10 +1,1 @@
-All EthEducators, by tag.
-
-E.g.
-
-
-Serena - link /n
-#nextbillion #ngos #development #cooperation
-
-Rob - link
-#community #remixIDE #solidity #workshops
+All EthEducators, by tags and reference audience
