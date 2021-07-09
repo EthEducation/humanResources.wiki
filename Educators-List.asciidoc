@@ -1,1 +1,2 @@
-All EthEducators, by tags and reference audience
+## A list of all EthEducators, tagged by audience level.
+E.g. Matteo T - link - #general #intro #usecase
