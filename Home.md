@@ -6,4 +6,4 @@ Here we could create and update:
 
 2) a list of graduate students looking for internships
 
-3) Universities programs / professors for interdisciplinary workshops
+3) Universities programs and professors for in-depth / interdisciplinary workshops
